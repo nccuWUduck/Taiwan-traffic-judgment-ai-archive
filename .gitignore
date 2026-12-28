@@ -1,0 +1,19 @@
+# 金鑰與環境設定（嚴禁上傳）
+.env
+*.env
+api_keys.txt
+*apikey*
+*secret*
+
+# Python 與 Jupyter 暫存檔
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.ipynb
+
+# 大型原始資料檔（本庫僅存 Prompt、AI 生成結果與獨立檢視器）
+*.pkl
+*.parquet
+*.zip
+*.sqlite3
+*.db

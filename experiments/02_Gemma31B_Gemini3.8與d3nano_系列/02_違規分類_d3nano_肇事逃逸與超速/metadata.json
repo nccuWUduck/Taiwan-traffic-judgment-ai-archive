@@ -1,0 +1,38 @@
+{
+  "series": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "experiment_no": "G2-02",
+  "title": "d3-nano 肇事逃逸與超速行駛違規分類推論",
+  "category": "逐案單一 JID 分析",
+  "dataset_split": "主資料集（2015/05–2025/07）",
+  "source_corpus_zip_range": "201505--(20251015Update).zip ～ 202507--(20250916Update).zip（2015/05–2025/07 主資料集，共 123 個 ZIP）",
+  "input_source_files": [
+    "交通裁決判決_三軌分類結構化資料庫.json",
+    "mega_prompt_gemma31b_speeding_full.jsonl（見 G2-01）",
+    "mega_prompt_gemma31b_hit_and_run_full.jsonl（見 G2-01）"
+  ],
+  "models": [
+    "vllm-sr/d3-nano"
+  ],
+  "inference_params": {
+    "interface": "model.system_one(state, questions)",
+    "dtype": "auto",
+    "device": "cuda"
+  },
+  "source_notebooks": [
+    "d3-nano_逃逸_超速.ipynb#c0-1"
+  ],
+  "contains_embedded_source_text": false,
+  "group_dir": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "folder_name": "02_違規分類_d3nano_肇事逃逸與超速",
+  "rel_dir": "experiments/02_Gemma31B_Gemini3.8與d3nano_系列/02_違規分類_d3nano_肇事逃逸與超速",
+  "outputs": [
+    {
+      "filename": "02_違規分類_d3nano_肇事逃逸與超速_9047案.jsonl",
+      "compressed": false,
+      "original_size_mb": 9.86,
+      "stored_size_mb": 9.86,
+      "last_modified": "2026-11-05",
+      "record_summary": "9,047 案（逐案單一 JID）"
+    }
+  ]
+}

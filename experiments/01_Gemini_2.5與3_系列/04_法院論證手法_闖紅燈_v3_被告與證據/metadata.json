@@ -1,0 +1,40 @@
+{
+  "series": "01_Gemini_2.5與3_系列",
+  "experiment_no": "G1-04",
+  "title": "法院論證手法分析：闖紅燈第三版—被告答辯與證據結構",
+  "category": "逐案單一 JID 分析",
+  "dataset_split": "主資料集（2015/05–2025/07）",
+  "source_corpus_zip_range": "201505--(20251015Update).zip ～ 202507--(20250916Update).zip（2015/05–2025/07 主資料集，共 123 個 ZIP）",
+  "input_source_files": [
+    "df_闖紅燈_data_final_analysis.pkl",
+    "golden_taxonomy.json（見 G1-02）"
+  ],
+  "models": [
+    "gemini-2.5-flash"
+  ],
+  "inference_params": {
+    "temperature": 0.1,
+    "output_format": "Markdown + 結構化 CSV 展開欄位"
+  },
+  "source_notebooks": [
+    "自架api2.ipynb#c30,c31"
+  ],
+  "contains_embedded_source_text": true,
+  "embedded_source_fields": [
+    "被告答辯依據",
+    "analysis_response"
+  ],
+  "group_dir": "01_Gemini_2.5與3_系列",
+  "folder_name": "04_法院論證手法_闖紅燈_v3_被告與證據",
+  "rel_dir": "experiments/01_Gemini_2.5與3_系列/04_法院論證手法_闖紅燈_v3_被告與證據",
+  "outputs": [
+    {
+      "filename": "04_法院論證手法_闖紅燈_v3_被告與證據_4818案.csv",
+      "compressed": false,
+      "original_size_mb": 21.68,
+      "stored_size_mb": 21.68,
+      "last_modified": "2026-04-27",
+      "record_summary": "4,818 案（逐案單一 JID，14 欄位，0 error）"
+    }
+  ]
+}

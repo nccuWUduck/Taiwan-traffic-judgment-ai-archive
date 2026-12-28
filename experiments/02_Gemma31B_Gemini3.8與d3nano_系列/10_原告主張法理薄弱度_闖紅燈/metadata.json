@@ -1,0 +1,38 @@
+{
+  "series": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "experiment_no": "G2-10",
+  "title": "原告主張法理薄弱程度與撰寫來源分析（闖紅燈）",
+  "category": "逐案單一 JID 分析",
+  "dataset_split": "主資料集（2015/05–2025/07）",
+  "source_corpus_zip_range": "201505--(20251015Update).zip ～ 202507--(20250916Update).zip（2015/05–2025/07 主資料集，共 123 個 ZIP）",
+  "input_source_files": [
+    "df_闖紅燈_data_final_analysis.pkl（4,758 筆；批跑期間涵蓋 4,798 筆）"
+  ],
+  "models": [
+    "models/gemma-4-31b-it"
+  ],
+  "inference_params": {
+    "temperature": 0.2,
+    "output_format": "JSON"
+  },
+  "source_notebooks": [
+    "把原告主張拉出來給LLM看.ipynb#c0-1"
+  ],
+  "contains_embedded_source_text": true,
+  "embedded_source_fields": [
+    "original_plaintiff_text"
+  ],
+  "group_dir": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "folder_name": "10_原告主張法理薄弱度_闖紅燈",
+  "rel_dir": "experiments/02_Gemma31B_Gemini3.8與d3nano_系列/10_原告主張法理薄弱度_闖紅燈",
+  "outputs": [
+    {
+      "filename": "10_原告主張法理薄弱度_闖紅燈_4798案.jsonl",
+      "compressed": false,
+      "original_size_mb": 11.58,
+      "stored_size_mb": 11.58,
+      "last_modified": "2026-07-08",
+      "record_summary": "4,798 案（逐案單一 JID，保留 original_plaintiff_text）"
+    }
+  ]
+}

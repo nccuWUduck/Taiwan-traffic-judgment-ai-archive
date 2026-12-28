@@ -1,0 +1,37 @@
+{
+  "series": "01_Gemini_2.5與3_系列",
+  "experiment_no": "G1-01",
+  "title": "法院論證手法分析：闖紅燈第二版（開放式自由標籤）",
+  "category": "逐案單一 JID 分析",
+  "dataset_split": "主資料集（2015/05–2025/07）",
+  "source_corpus_zip_range": "201505--(20251015Update).zip ～ 202507--(20250916Update).zip（2015/05–2025/07 主資料集，共 123 個 ZIP）",
+  "input_source_files": [
+    "df_闖紅燈_data_final_analysis.pkl（4,758 筆；早期全量批跑 4,818 筆）",
+    "法院論證手法_enterprise_闖紅燈_第二版.csv（前 919 筆續跑基底）"
+  ],
+  "models": [
+    "gemini-2.5-flash",
+    "Gemini Enterprise (Gemini 2.5 Pro)（前 919 筆基底）"
+  ],
+  "inference_params": {
+    "temperature": 0.2,
+    "output_format": "Markdown"
+  },
+  "source_notebooks": [
+    "自架api.ipynb#c10"
+  ],
+  "contains_embedded_source_text": false,
+  "group_dir": "01_Gemini_2.5與3_系列",
+  "folder_name": "01_法院論證手法_闖紅燈_v2_開放標籤",
+  "rel_dir": "experiments/01_Gemini_2.5與3_系列/01_法院論證手法_闖紅燈_v2_開放標籤",
+  "outputs": [
+    {
+      "filename": "01_法院論證手法_闖紅燈_v2_開放標籤_4818案.csv",
+      "compressed": false,
+      "original_size_mb": 17.43,
+      "stored_size_mb": 17.43,
+      "last_modified": "2026-01-08",
+      "record_summary": "4,818 案（逐案單一 JID，6 筆 error）"
+    }
+  ]
+}

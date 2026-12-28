@@ -1,0 +1,35 @@
+{
+  "series": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "experiment_no": "G2-05",
+  "title": "分類體系建構：原告主張次分類標準化對照",
+  "category": "跨案歸納／分類體系（無 JID）",
+  "dataset_split": "主資料集衍生（2015/05–2025/07）",
+  "source_corpus_zip_range": "201505--(20251015Update).zip ～ 202507--(20250916Update).zip（2015/05–2025/07 主資料集，共 123 個 ZIP）",
+  "input_source_files": [
+    "argument_pairs_v13_purified.jsonl（見 G2-03）"
+  ],
+  "models": [
+    "models/gemma-4-31b-it"
+  ],
+  "inference_params": {
+    "temperature": 0.1,
+    "output_format": "JSON"
+  },
+  "source_notebooks": [
+    "暴力法分類原告主張.ipynb#c3"
+  ],
+  "contains_embedded_source_text": false,
+  "group_dir": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "folder_name": "05_分類體系_原告次分類對照",
+  "rel_dir": "experiments/02_Gemma31B_Gemini3.8與d3nano_系列/05_分類體系_原告次分類對照",
+  "outputs": [
+    {
+      "filename": "05_分類體系_原告次分類對照.json",
+      "compressed": false,
+      "original_size_mb": 0.21,
+      "stored_size_mb": 0.21,
+      "last_modified": "2026-08-12",
+      "record_summary": "原始次分類 → 標準次分類對照字典"
+    }
+  ]
+}

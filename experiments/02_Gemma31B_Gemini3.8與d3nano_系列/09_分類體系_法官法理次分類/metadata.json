@@ -1,0 +1,43 @@
+{
+  "series": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "experiment_no": "G2-09",
+  "title": "分類體系建構：法官法理說法次分類聚類",
+  "category": "跨案歸納／分類體系（無 JID）",
+  "dataset_split": "主資料集衍生（2015/05–2025/07）",
+  "source_corpus_zip_range": "201505--(20251015Update).zip ～ 202507--(20250916Update).zip（2015/05–2025/07 主資料集，共 123 個 ZIP）",
+  "input_source_files": [
+    "new_info_from_court.jsonl（見 G2-08）"
+  ],
+  "models": [
+    "models/gemma-4-31b-it"
+  ],
+  "inference_params": {
+    "temperature": 0.1,
+    "output_format": "JSON"
+  },
+  "source_notebooks": [
+    "p_to_c_基礎.ipynb#c5"
+  ],
+  "contains_embedded_source_text": false,
+  "group_dir": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "folder_name": "09_分類體系_法官法理次分類",
+  "rel_dir": "experiments/02_Gemma31B_Gemini3.8與d3nano_系列/09_分類體系_法官法理次分類",
+  "outputs": [
+    {
+      "filename": "09_分類體系_法官法理次分類.json",
+      "compressed": false,
+      "original_size_mb": 0.33,
+      "stored_size_mb": 0.33,
+      "last_modified": "2026-07-24",
+      "record_summary": "各法理名詞之次分類聚類結果 JSON"
+    },
+    {
+      "filename": "09_分類體系_法官法理次分類總表.csv",
+      "compressed": false,
+      "original_size_mb": 0.32,
+      "stored_size_mb": 0.32,
+      "last_modified": "2026-07-24",
+      "record_summary": "對應上述結果之扁平化 CSV 總表"
+    }
+  ]
+}

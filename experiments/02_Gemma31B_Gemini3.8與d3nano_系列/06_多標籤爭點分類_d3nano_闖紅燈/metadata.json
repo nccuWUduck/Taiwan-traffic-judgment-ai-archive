@@ -1,0 +1,52 @@
+{
+  "series": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "experiment_no": "G2-06",
+  "title": "d3-nano 闖紅燈多標籤爭點分類與信心度推論",
+  "category": "逐案單一 JID 分析",
+  "dataset_split": "主資料集（2015/05–2025/07）",
+  "source_corpus_zip_range": "201505--(20251015Update).zip ～ 202507--(20250916Update).zip（2015/05–2025/07 主資料集，共 123 個 ZIP）",
+  "input_source_files": [
+    "argument_pairs_v14_purified.jsonl（見 G2-03）"
+  ],
+  "models": [
+    "vllm-sr/d3-nano"
+  ],
+  "inference_params": {
+    "interface": "model.system_one(state, questions)",
+    "dtype": "auto",
+    "device": "cuda"
+  },
+  "source_notebooks": [
+    "decison_model.ipynb#c8,c9,c14"
+  ],
+  "contains_embedded_source_text": false,
+  "group_dir": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "folder_name": "06_多標籤爭點分類_d3nano_闖紅燈",
+  "rel_dir": "experiments/02_Gemma31B_Gemini3.8與d3nano_系列/06_多標籤爭點分類_d3nano_闖紅燈",
+  "outputs": [
+    {
+      "filename": "06_多標籤爭點分類_d3nano_闖紅燈_3144案.jsonl",
+      "compressed": false,
+      "original_size_mb": 0.67,
+      "stored_size_mb": 0.67,
+      "last_modified": "2026-10-29",
+      "record_summary": "3,144 案（逐案單一 JID）"
+    },
+    {
+      "filename": "06_多標籤爭點分類_d3nano_闖紅燈_含信心度_1797案.jsonl",
+      "compressed": false,
+      "original_size_mb": 1.02,
+      "stored_size_mb": 1.02,
+      "last_modified": "2026-10-29",
+      "record_summary": "1,797 案（逐案單一 JID，含信心度）"
+    },
+    {
+      "filename": "06_多標籤爭點分類_d3nano_評估指標.csv",
+      "compressed": false,
+      "original_size_mb": 0.0,
+      "stored_size_mb": 0.0,
+      "last_modified": "2026-10-29",
+      "record_summary": "各爭點類別 Precision／Recall 評估指標表"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "series": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "experiment_no": "G2-04",
+  "title": "原告主張與法院理由攻防配對：闖紅燈驗證集（2025/09–2026/06）",
+  "category": "逐案單一 JID 分析（時間外驗證集）",
+  "dataset_split": "時間外驗證集（2025/09–2026/06）",
+  "source_corpus_zip_range": "202509--(20260816Update).zip ～ 202606--(20260916Update).zip（2025/09–2026/06 時間外驗證集，共 10 個 ZIP）",
+  "jid_date_range": "20250901 ～ 20260630",
+  "overlap_with_main_dataset_jids": 0,
+  "input_source_files": [
+    "2025_2026闖紅燈_合併結果_含歷審.pkl（419 筆；源自 2025_2026闖紅燈_合併結果.pkl 457 筆補爬歷審與清洗）"
+  ],
+  "models": [
+    "models/gemma-4-31b-it"
+  ],
+  "inference_params": {
+    "temperature": 0.1,
+    "output_format": "JSON"
+  },
+  "source_notebooks": [
+    "用2025_09闖紅燈驗證_本地向量化.ipynb#c5,c8,c11"
+  ],
+  "contains_embedded_source_text": true,
+  "group_dir": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "folder_name": "04_攻防配對_闖紅燈_驗證集_2025_2026",
+  "rel_dir": "experiments/02_Gemma31B_Gemini3.8與d3nano_系列/04_攻防配對_闖紅燈_驗證集_2025_2026",
+  "outputs": [
+    {
+      "filename": "04_攻防配對_闖紅燈_驗證集_2025_2026_243案.jsonl",
+      "compressed": false,
+      "original_size_mb": 0.75,
+      "stored_size_mb": 0.75,
+      "last_modified": "2026-09-21",
+      "record_summary": "243 案（逐案單一 JID，時間外驗證集）"
+    }
+  ]
+}

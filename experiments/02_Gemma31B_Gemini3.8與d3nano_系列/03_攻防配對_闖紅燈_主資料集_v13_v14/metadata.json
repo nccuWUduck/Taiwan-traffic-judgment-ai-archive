@@ -1,0 +1,44 @@
+{
+  "series": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "experiment_no": "G2-03",
+  "title": "原告主張與法院理由攻防配對：闖紅燈主資料集（v13／v14）",
+  "category": "逐案單一 JID 分析",
+  "dataset_split": "主資料集（2015/05–2025/07）",
+  "source_corpus_zip_range": "201505--(20251015Update).zip ～ 202507--(20250916Update).zip（2015/05–2025/07 主資料集，共 123 個 ZIP）",
+  "jid_date_range": "20150501 ～ 20250731",
+  "input_source_files": [
+    "df_闖紅燈_data_final_analysis.pkl（4,758 筆中篩選未上訴並經正則切分與純化得 3,161 案）"
+  ],
+  "models": [
+    "models/gemma-4-31b-it"
+  ],
+  "inference_params": {
+    "temperature": 0.1,
+    "output_format": "JSON"
+  },
+  "source_notebooks": [
+    "p_to_c_基礎.ipynb#c11"
+  ],
+  "contains_embedded_source_text": true,
+  "group_dir": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "folder_name": "03_攻防配對_闖紅燈_主資料集_v13_v14",
+  "rel_dir": "experiments/02_Gemma31B_Gemini3.8與d3nano_系列/03_攻防配對_闖紅燈_主資料集_v13_v14",
+  "outputs": [
+    {
+      "filename": "03_攻防配對_闖紅燈_v13_3161案.jsonl",
+      "compressed": false,
+      "original_size_mb": 10.95,
+      "stored_size_mb": 10.95,
+      "last_modified": "2026-08-05",
+      "record_summary": "3,161 案（逐案單一 JID，v13 高保真純化版）"
+    },
+    {
+      "filename": "03_攻防配對_闖紅燈_v14_3161案.jsonl",
+      "compressed": false,
+      "original_size_mb": 10.98,
+      "stored_size_mb": 10.98,
+      "last_modified": "2026-09-30",
+      "record_summary": "3,161 案（逐案單一 JID，v14 次分類標準化版）"
+    }
+  ]
+}

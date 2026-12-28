@@ -1,0 +1,46 @@
+{
+  "series": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "experiment_no": "G2-01",
+  "title": "交通判決多任務抽取（肇事逃逸／超速行駛）",
+  "category": "逐案單一 JID 分析",
+  "dataset_split": "主資料集（2015/05–2025/07）",
+  "source_corpus_zip_range": "201505--(20251015Update).zip ～ 202507--(20250916Update).zip（2015/05–2025/07 主資料集，共 123 個 ZIP）",
+  "input_source_files": [
+    "交通裁決判決_三軌分類結構化資料庫.json（39,154 筆中取軌道一常規一審 34,330 筆再以關鍵字篩選）"
+  ],
+  "models": [
+    "models/gemma-4-31b-it",
+    "gemini-3.8-flash-high"
+  ],
+  "model_notes": "兩模型混跑（Gemma-4-31B-it 為主批次，Gemini 3.8 Flash High 倒序補跑加速）",
+  "inference_params": {
+    "temperature": 0.1,
+    "output_format": "JSON"
+  },
+  "source_notebooks": [
+    "長任務對31B_38F確認.ipynb#c6-9",
+    "長任務對31B_38F確認2.ipynb#c2-3"
+  ],
+  "contains_embedded_source_text": false,
+  "group_dir": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "folder_name": "01_多任務抽取_肇事逃逸與超速",
+  "rel_dir": "experiments/02_Gemma31B_Gemini3.8與d3nano_系列/01_多任務抽取_肇事逃逸與超速",
+  "outputs": [
+    {
+      "filename": "01_多任務抽取_肇事逃逸_4869案.jsonl.gz",
+      "compressed": true,
+      "original_size_mb": 91.89,
+      "stored_size_mb": 14.92,
+      "last_modified": "2026-11-01",
+      "record_summary": "4,869 案（逐案單一 JID）"
+    },
+    {
+      "filename": "01_多任務抽取_超速行駛_4507案.jsonl.gz",
+      "compressed": true,
+      "original_size_mb": 97.63,
+      "stored_size_mb": 14.82,
+      "last_modified": "2026-11-03",
+      "record_summary": "4,507 案（逐案單一 JID）"
+    }
+  ]
+}

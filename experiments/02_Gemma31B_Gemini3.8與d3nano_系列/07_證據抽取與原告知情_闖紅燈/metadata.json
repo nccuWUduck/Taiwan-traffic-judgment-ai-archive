@@ -1,0 +1,35 @@
+{
+  "series": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "experiment_no": "G2-07",
+  "title": "法院判決證據抽取與原告知情多 Agent 分析（闖紅燈）",
+  "category": "逐案單一 JID 分析",
+  "dataset_split": "主資料集（2015/05–2025/07）",
+  "source_corpus_zip_range": "201505--(20251015Update).zip ～ 202507--(20250916Update).zip（2015/05–2025/07 主資料集，共 123 個 ZIP）",
+  "input_source_files": [
+    "df_闖紅燈_data_final_analysis.pkl（4,758 筆）"
+  ],
+  "models": [
+    "models/gemma-4-31b-it"
+  ],
+  "inference_params": {
+    "temperature": 0.1,
+    "output_format": "JSON"
+  },
+  "source_notebooks": [
+    "分析法官說法_證據.ipynb#c0-1"
+  ],
+  "contains_embedded_source_text": true,
+  "group_dir": "02_Gemma31B_Gemini3.8與d3nano_系列",
+  "folder_name": "07_證據抽取與原告知情_闖紅燈",
+  "rel_dir": "experiments/02_Gemma31B_Gemini3.8與d3nano_系列/07_證據抽取與原告知情_闖紅燈",
+  "outputs": [
+    {
+      "filename": "07_證據與原告知情_闖紅燈_4758案.jsonl",
+      "compressed": false,
+      "original_size_mb": 20.82,
+      "stored_size_mb": 20.82,
+      "last_modified": "2026-10-07",
+      "record_summary": "4,758 案（逐案單一 JID）"
+    }
+  ]
+}

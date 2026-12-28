@@ -1,0 +1,45 @@
+{
+  "series": "01_Gemini_2.5與3_系列",
+  "experiment_no": "G1-02",
+  "title": "分類體系建構：闖紅燈原告主張與法院反駁「黃金標籤標準」",
+  "category": "跨案歸納／分類體系（無 JID）",
+  "dataset_split": "主資料集衍生（2015/05–2025/07）",
+  "source_corpus_zip_range": "201505--(20251015Update).zip ～ 202507--(20250916Update).zip（2015/05–2025/07 主資料集，共 123 個 ZIP）",
+  "input_source_files": [
+    "法院論證手法_enterprise_闖紅燈_第二版_flash.csv（階段一輸入，見 G1-01）",
+    "taxonomy_rules.json（階段二輸入，本實驗階段一產出）"
+  ],
+  "models": [
+    "gemini-3-pro-preview"
+  ],
+  "inference_params": {
+    "stage1_temperature": 0.2,
+    "stage2_temperature": 0.0,
+    "output_format": "JSON"
+  },
+  "source_notebooks": [
+    "自架api2.ipynb#c1-2"
+  ],
+  "contains_embedded_source_text": false,
+  "group_dir": "01_Gemini_2.5與3_系列",
+  "folder_name": "02_分類體系_黃金標籤標準",
+  "rel_dir": "experiments/01_Gemini_2.5與3_系列/02_分類體系_黃金標籤標準",
+  "outputs": [
+    {
+      "filename": "02_分類體系_初版規則.json",
+      "compressed": false,
+      "original_size_mb": 0.05,
+      "stored_size_mb": 0.05,
+      "last_modified": "2026-01-10",
+      "record_summary": "階段一初版分類規則 JSON"
+    },
+    {
+      "filename": "02_分類體系_黃金標籤標準.json",
+      "compressed": false,
+      "original_size_mb": 0.06,
+      "stored_size_mb": 0.06,
+      "last_modified": "2026-01-10",
+      "record_summary": "階段二精煉後之黃金分類標準 JSON"
+    }
+  ]
+}
