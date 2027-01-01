@@ -33,6 +33,9 @@
 
 ## 二、原始司法院開放資料篩選漏斗與關鍵字筆數來源（原檔不上傳）
 
+- **官方資料來源**：[司法院資料開放平臺（裁判書資料集）](https://opendata.judicial.gov.tw/dataset?categoryTheme4Sys%5B0%5D=051&sort.publishedDate.order=desc&page=1#)
+- **下載與前處理方式**：於平臺篩選條件選擇「**裁判書**」，登入後下載取得之原始檔案為 **`.rar`** 壓縮檔；因本專案以 Python 開發與批次解壓處理，故事先將 `.rar` 統一轉檔為 **`.zip`** 後再進行以下逐層篩選。
+
 本庫所有 AI 生成結果源自兩批**時間完全不重疊**的司法院裁判書開放資料（已驗證主資料集與驗證集 JID 重疊數為 **`0` 案**）。
 
 ### 1. 主資料集：`201505--(20251015Update).zip` ～ `202507--(20250916Update).zip`（123 個 ZIP）
@@ -435,3 +438,12 @@ with gzip.open(
     for line in f:
         record = json.loads(line)
 ```
+
+---
+
+## 八、有趣的資料與延伸閱讀
+
+1. **司法院「終結案件」開放資料**：可在同一個[司法院資料開放平臺](https://opendata.judicial.gov.tw/dataset?categoryTheme4Sys%5B0%5D=051&sort.publishedDate.order=desc&page=1#)查詢與下載「終結案件」相關資料集。
+2. **國立清華大學人文社會 AI 應用與發展研究中心（HSSAI）相關司法研究平臺**：
+   - 裁判書研究平臺：https://hssai-verdictstudy.phys.nthu.edu.tw/
+   - 憲法法庭／大法官解釋研究平臺：https://hssai-concourt.phys.nthu.edu.tw/
